@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Egy meleg, téli karácsonyi oldal — a karácsony, a Mikulás, a rénszarvas és az ajándékozás története.">
+  <title>Boldog Karácsonyt! — Téli mesék</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <!-- Interactive snowfall canvas (snow accumulates & reacts to the cursor) -->
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="#top">❄ Téli mesék</a>
+    <nav class="site-nav" aria-label="Fejezetek">
+      <a href="#karacsony">Karácsony</a>
+      <a href="#mikulas">Mikulás</a>
+      <a href="#renszarvas">Rénszarvas</a>
+      <a href="#ajandek">Ajándék</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <p class="hero-kicker">Ünnepi történetek egy hóesésben</p>
+      <h1 class="hero-title">Boldog<br><em>Karácsonyt!</em></h1>
+      <p class="hero-sub">Négy történet a téli ünnepről — olvasd el őket meleg takaró alatt, míg kívül havazik.</p>
+      <a class="hero-cta" href="#karacsony">Kezdd az olvasást ↓</a>
+    </section>
+
+    <!-- 1. A karácsony miről szól — tree.png -->
+    <section class="story" id="karacsony">
+      <div class="story-inner">
+        <figure class="story-figure reveal">
+          <img src="tree.png" alt="Karácsonyfa" loading="lazy">
+        </figure>
+        <div class="story-text reveal">
+          <span class="story-kicker">01 · Karácsony</span>
+          <h2>A karácsony miről szól</h2>
+          <p>A karácsony nem csupán egy dátum a naptárban, hanem egy csendesebb, meghittebb időszak, amikor kicsit lelassulunk és egymásra figyelünk. A fények, a fenyő illata és az év végi összegzés mind azt segítik, hogy kiszakadjunk a hétköznapok rohanásából. Igazán akkor válik teljessé, amikor megosztjuk a figyelmünket, a türelmünket és az időnket azokkal, akik fontosak nekünk — akár egy közös vacsora mellett, akár egy egyszerű, őszinte beszélgetésben.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. A Mikulás története — santa.png -->
+    <section class="story story--flip" id="mikulas">
+      <div class="story-inner">
+        <figure class="story-figure reveal">
+          <img src="santa.png" alt="Mikulás" loading="lazy">
+        </figure>
+        <div class="story-text reveal">
+          <span class="story-kicker">02 · Mikulás</span>
+          <h2>A Mikulás története</h2>
+          <p>A Mikulás alakja évszázadok során formálódott: a történet gyökerei a negyedik századi Myra püspökéig, Szent Miklósig nyúlnak, aki titokban segítette a rászorulókat. A legenda az évszázadok alatt utazott tovább, összefonódott az északi néphagyományokkal, a téli ajándékozás szokásaival és a vörös kabátos, hófehér szakállú jótevő képével. Ma már egyszerre jelképezi a gyermeki várakozás varázsát és azt a gondolatot, hogy jónak lenni és adni mindig érdemes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. A rénszarvas története — rednose.png -->
+    <section class="story" id="renszarvas">
+      <div class="story-inner">
+        <figure class="story-figure reveal">
+          <img src="rednose.png" alt="Piros orrú rénszarvas" loading="lazy">
+        </figure>
+        <div class="story-text reveal">
+          <span class="story-kicker">03 · Rénszarvas</span>
+          <h2>A rénszarvas története</h2>
+          <p>A téli mesék világában a rénszarvasok a fagyos északi tájak és a szánnal száguldó éjszakai utazások elmaradhatatlan társai. Különleges helyet foglal el közöttük a piros orrú rénszarvas története: azé, akit eleinte másnak láttak a különlegessége miatt, mégis éppen az a fény lett a legnagyobb erőssége, amely utat mutatott a sűrű hóesésben és a sötétben. Emlékeztet arra, hogy ami elsőre szokatlannak tűnik, abból gyakran éppen a legfontosabb érték születik.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Az ajándékozás öröme — present_pile.png -->
+    <section class="story story--flip" id="ajandek">
+      <div class="story-inner">
+        <figure class="story-figure reveal">
+          <img src="present_pile.png" alt="Ajándékhegy" loading="lazy">
+        </figure>
+        <div class="story-text reveal">
+          <span class="story-kicker">04 · Ajándék</span>
+          <h2>Az ajándékozás öröme</h2>
+          <p>Az ajándékozás öröme ritkán a csomagolópapír vagy az ajándék értékében rejlik — sokkal inkább abban a pillanatban, amikor eltalálunk valamit, ami a másiknak igazán örömet szerez. Egy apró figyelmesség, egy kézzel írt sor vagy egy régóta vágyott tárgy mind ugyanazt üzeni: gondoltam rád, és fontos vagy nekem. Sokszor az adó legalább annyit kap vissza a másik mosolyából, mint amennyit maga átnyújtott.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-snow">❄ ❅ ❄</p>
+    <p>Készült szeretettel, hóesésben · Boldog ünnepet mindenkinek!</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
